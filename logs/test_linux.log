@@ -1,0 +1,7 @@
+Dette er ikke en loglinje
+Oct 21 08:15:11 server01 sshd[1902]: Failed password for root from 203.0.113.45 port 48920 ssh2
+Feb 30 08:15:11 server01 kernel: Link is Down
+Oct 21 25:15:11 server01 kernel: Link is Down
+Oct 21 08:15:11 server01
+
+Oct 21 08:50:12 server01 kernel: Link is Down

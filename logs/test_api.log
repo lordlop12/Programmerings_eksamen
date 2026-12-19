@@ -1,0 +1,7 @@
+Dette er ikke en loglinje
+result=INVALID_REQUEST|client_id=C1004|source_ip=198.51.100.24|action=CREATE_ORDER|request_id=TEST-001|quantity=abc|auth_status=AUTHENTICATED|timestamp=2026-10-21T08:05:40
+timestamp=2026-02-30T08:05:40|client_id=C1001|source_ip=198.51.100.21|action=CREATE_ORDER|request_id=TEST-002|auth_status=AUTHENTICATED|result=SUCCESS
+timestamp=2026-10-21T08:05:40|client_id=C1001|source_ip=198.51.100.21|action=CREATE_ORDER|request_id=TEST-003|auth_status=AUTHENTICATED
+timestamp=2026-10-21T08:05:40|client_id=|source_ip=198.51.100.21|action=CREATE_ORDER|request_id=TEST-004|auth_status=AUTHENTICATED|result=SUCCESS
+timestamp=2026-10-21T08:05:40|client_id=C1001|source_ip=198.51.100.21|action=CREATE_ORDER|request_id=TEST-005|auth_status=AUTHENTICATED|result=SUCCESS|brokenfield
+timestamp=2026-10-21T08:05:40|client_id=UNKNOWN|source_ip=203.0.113.45|action=CREATE_ORDER|request_id=TEST-006|auth_status=FAILED|result=AUTHENTICATION_FAILED
